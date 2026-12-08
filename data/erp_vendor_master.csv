@@ -1,0 +1,51 @@
+Vendor_ID,Vendor_Name,Country,Category,Payment_Terms_Days
+VND_1000,Global_Facilities_Supply_0,USA,Raw Materials,30
+VND_1001,Global_Consulting_Supply_1,Germany,IT & Software,30
+VND_1002,Global_Raw_Supply_2,Germany,Raw Materials,30
+VND_1003,Global_Consulting_Supply_3,India,Consulting,30
+VND_1004,Global_Consulting_Supply_4,USA,Raw Materials,45
+VND_1005,Global_Logistics_Supply_5,USA,IT & Software,30
+VND_1006,Global_Raw_Supply_6,USA,Consulting,30
+VND_1007,Global_Raw_Supply_7,India,Logistics,30
+VND_1008,Global_Raw_Supply_8,UK,Raw Materials,30
+VND_1009,Global_Consulting_Supply_9,USA,IT & Software,30
+VND_1010,Global_Facilities_Supply_10,UK,Logistics,30
+VND_1011,Global_Raw_Supply_11,USA,Logistics,15
+VND_1012,Global_Consulting_Supply_12,India,Facilities,30
+VND_1013,Global_Logistics_Supply_13,UK,Consulting,30
+VND_1014,Global_Facilities_Supply_14,USA,Raw Materials,45
+VND_1015,Global_Logistics_Supply_15,Canada,IT & Software,45
+VND_1016,Global_Facilities_Supply_16,Germany,Facilities,30
+VND_1017,Global_Consulting_Supply_17,USA,Consulting,60
+VND_1018,Global_IT_Supply_18,UK,Facilities,30
+VND_1019,Global_Facilities_Supply_19,UK,Consulting,60
+VND_1020,Global_Logistics_Supply_20,Canada,Consulting,30
+VND_1021,Global_Consulting_Supply_21,India,Raw Materials,15
+VND_1022,Global_Facilities_Supply_22,Germany,Consulting,30
+VND_1023,Global_IT_Supply_23,UK,Facilities,45
+VND_1024,Global_IT_Supply_24,UK,Consulting,45
+VND_1025,Global_Raw_Supply_25,Canada,Raw Materials,30
+VND_1026,Global_Raw_Supply_26,Germany,Raw Materials,30
+VND_1027,Global_Logistics_Supply_27,USA,Facilities,30
+VND_1028,Global_Facilities_Supply_28,USA,Logistics,30
+VND_1029,Global_Facilities_Supply_29,USA,Logistics,15
+VND_1030,Global_Raw_Supply_30,USA,Consulting,30
+VND_1031,Global_Facilities_Supply_31,UK,IT & Software,30
+VND_1032,Global_Facilities_Supply_32,USA,Consulting,45
+VND_1033,Global_IT_Supply_33,USA,Facilities,30
+VND_1034,Global_Raw_Supply_34,USA,Facilities,60
+VND_1035,Global_Consulting_Supply_35,USA,Facilities,30
+VND_1036,Global_Raw_Supply_36,Germany,Facilities,45
+VND_1037,Global_Consulting_Supply_37,India,Facilities,45
+VND_1038,Global_IT_Supply_38,Germany,Raw Materials,30
+VND_1039,Global_Logistics_Supply_39,Canada,Logistics,30
+VND_1040,Global_Facilities_Supply_40,Germany,Facilities,45
+VND_1041,Global_IT_Supply_41,Canada,IT & Software,60
+VND_1042,Global_Facilities_Supply_42,India,IT & Software,30
+VND_1043,Global_Logistics_Supply_43,UK,IT & Software,30
+VND_1044,Global_Logistics_Supply_44,USA,IT & Software,45
+VND_1045,Global_IT_Supply_45,USA,Raw Materials,45
+VND_1046,Global_Logistics_Supply_46,Germany,IT & Software,30
+VND_1047,Global_Consulting_Supply_47,Germany,Facilities,15
+VND_1048,Global_Logistics_Supply_48,UK,Consulting,60
+VND_1049,Global_Facilities_Supply_49,USA,IT & Software,30
